@@ -1,0 +1,21 @@
+<!doctype html>
+<!-- Web copy of the Tableau data app, for embedding in a Tableau Public dashboard (Web Page object).
+     Built by scripts/build-web.mjs into web/dist/. Same app.js and styles as the package; standalone.js
+     stands in for the Tableau Extensions API and serves the rows in app-data.js. -->
+<html lang="en-AU">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>My Training, Week by Week</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="src/styles.css?v=aeec78814f" />
+  </head>
+  <body>
+    <div id="app"></div>
+    <script src="src/app-data.js?v=04e776697b"></script>
+    <script src="src/standalone.js?v=b15ba1da79"></script>
+    <script src="src/meta.js?v=0b2f17b014"></script>
+    <script src="src/app.js?v=2a7dbb2826"></script>
+  </body>
+</html>
